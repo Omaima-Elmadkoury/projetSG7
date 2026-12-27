@@ -1,0 +1,23 @@
+{% extends "base.html.twig" %} 
+{% block title %}page de modification{% endblock %}
+ {% block body %}     
+<h6>modifier un produit</h6>   
+  <form action="/modifierProduit" method="post">    
+     <div>         
+    <input type="hidden"  name="id" value="{{ produit.id }}" required>           
+ Nom : <input type="text"  name="nom" value="{{ produit.nom }}" required>        
+ </div>         
+<div>             
+    Description : <input type="text"  name="description" value="{{ produit.description }}" >        
+ </div>                                                                   
+  <div>          
+      Quantité : <input type="number"  name="quantite" value="{{ produit.qte }}" required>         
+</div>         
+<div>            
+    Prix : <input type="float"  name="prix" value="{{ produit.prix }}" required>        
+ </div>         
+<div>             
+    <button type="submit">Modifier</button>         
+</div>     
+</form>  
+{% endblock %} 

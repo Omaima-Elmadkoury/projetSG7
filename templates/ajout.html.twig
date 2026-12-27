@@ -1,0 +1,16 @@
+{% extends "base.html.twig" %}
+  {% block title %}ajout produit{% endblock %}
+    {% block body %}
+    <br>
+   <form action="ajoutProduit" method="post">
+        Nom : <input type="text" name ="nom" required>
+        <br>
+         Description : <input type="text" name ="description" >
+        <br>
+         Quantité : <input type="number" name ="qte" required>
+        <br>         
+         Prix : <input type="float" name ="prix" required>
+        <br>
+        <input type="submit" value ="Valider">
+   </form>
+        {% endblock %}

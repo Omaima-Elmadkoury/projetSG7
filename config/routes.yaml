@@ -3,3 +3,11 @@ controllers:
         path: ../src/Controller/
         namespace: App\Controller
     type: attribute
+
+number:
+    path: /number
+    controller: App\Controller\Controller::number
+
+home:
+    path: /home
+    controller: App\Controller\Controller::index
